@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="삐까뻔쩍홈케어">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2545"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <path d="M32 11l4.3 12.7L49 28l-12.7 4.3L32 45l-4.3-12.7L15 28l12.7-4.3L32 11z" fill="#ffffff"/>
+  <path d="M48 12l1.6 4.4L54 18l-4.4 1.6L48 24l-1.6-4.4L42 18l4.4-1.6L48 12z" fill="#7dd3fc"/>
+  <circle cx="18" cy="46" r="3" fill="#7dd3fc"/>
+</svg>
