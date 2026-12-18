@@ -28,4 +28,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://xn--hl0bn72a9ibqyjesgiyh1vn.com/sitemap.xml
+Sitemap: https://xn--hl0bn72a9ib86sf6o.com/sitemap.xml
